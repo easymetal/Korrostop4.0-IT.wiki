@@ -9,7 +9,7 @@
 ### [Tutte le funzioni](Tutte-le-funzioni)
 
 ### [Manuale](Manuale)
-1. [Intro](Manuale Intro)
+1. [Intro](Manuale-Intro)
 1. [Immissione dati](Manuale-Immissione-dati)
 1. [Visualizzazione dati](Manuale-Visualizzazione-dati)
     1. [Schermata d’avvio](Manuale-Schermata-d’avvio)
