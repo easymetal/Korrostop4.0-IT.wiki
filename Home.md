@@ -1,15 +1,15 @@
-# _**Korrostop4.0**_ deutschsprachige Wiki Seiten!
+# _**Korrostop4.0**_ informazioni in italiano!
 
-## Was ist _**Korrostop4.0**_
+## Che cos’è _**Korrostop4.0**_
 
-_**Korrostop4.0**_ ist ein zuverlässiges, präzises Messgerät zur Messung von Leitwert, Temperatur und Durchfluss von deionisiertem Wasser nach der Behandlung mit dem _**E.KO IONISER**_ System. [_**Korrostop4.0**_](https://www.easymetal.com/produkte/korrostop-40/korrostop-40.html) ist ausschließlich zum Einsatz mit der [_**E.KO IONISER**_](https://www.easymetal.com/produkte/eko-ioniser/anwendungsbereiche.html) Serie von [_**easymetal**_](https://www.easymetal.com/) zugelassen. Der Betrieb von _**Korrostop4.0**_ an anderen Deionisiersystemen ist nicht gestattet. Sollte _**Korrostop4.0**_ in Verbindung mit Fremdprodukten (Deionisiersysteme) widerrechtlich betrieben werden, fallen Lizenzgebühren als nachträglich zu verrechnende Kosten an, die nur in Verbindung mit dem _**E.KO IONISER 1501/1502/1503**_ abgedeckt sind.
+_**Korrostop4.0**_ è un dispositivo affidabile e preciso per la misurazione di conduttanza, temperatura e flusso dell’acqua deionizzata dopo il trattamento con il sistema _**E.KO IONISER**_ . Il dispositivo di misurazione [_**Korrostop4.0**_](https://www.easymetal.com/it/prodotti/korrostop-40/korrostop-40.html) è esclusivamente progettato per l’utilizzo con un sistema [_**E.KO IONISER**_](https://www.easymetal.com/it/prodotti/eko-ioniser/settori-di-utilizzo.html) [_**easymetal**_](https://www.easymetal.com/). Non è consentito l’utilizzo di _**Korrostop4.0**_ con altri sistemi di deionizzazione. Qualora _**Korrostop4.0**_ venga indebitamente utilizzato con prodotti (sistemi di deionizzazione) di altri fornitori, saranno addebitati a posteriori i costi relativi ai diritti di licenza che risultano coperti solo in caso di utilizzo con _**E.KO IONISER 1501/1502/1503**_ .
 
 
-Ursprünglich für den industriellen Einsatz für die [Wasseraufbereitung bei funkenerosivem Schneiden](https://www.easymetal.com/branchenloesungen/edm/prozesswasser-erodiermaschine-optimale-wasserqualitaet.html) konzipiert, werden die _**E.KO IONISER**_ mit _**Korrostop4.0**_ aufgrund der hohen Qualität immer häufiger in anderen Bereichen eingesetzt.
+Inizialmente concepito per l’uso industriale nel [trattamento dell’acqua per i tagli a elettroerosione](https://www.easymetal.com/it/settori-di-applicazione/edm/utilizzo-nel-settore-edm.html), l’_**E.KO IONISER**_ con _**Korrostop4.0**_ , grazie all’elevata qualità, viene sempre più di frequente utilizzato in altri settori.
 
-Die Kombination von _**E.KO IONISER**_ mit _**Korrostop4.0**_ ist mit allen EDM-Maschinen (Hersteller unabhängig) kompatibel und bietet mit seinen vielen Kommunikationskanälen volle Integrierbarkeit in Ihre bestehende Firmen IT. _**Korrostop4.0**_ ist das ideale Messgerät um die Prozessautomatisierung in Ihrem Unternehmen zu perfektionieren. Siehe auch [**Features**](Alle-Features).
+La combinazione di _**E.KO IONISER**_ e _**Korrostop4.0**_ è compatibile con tutti gli apparecchi per EDM di qualsiasi produttore e, grazie ai suoi molti canali, offre un’integrabilità totale nel vostro sistema informatico aziendale esistente. _**Korrostop4.0**_ è il dispositivo di misurazione ideale per perfezionare l’automazione dei processi nella vostra azienda. Si vedano anche le [**Funzioni**](Tutte-le-funzioni).
 
-## Hier finden Sie deutschsprachige Informationen zu
+## Qui potrete trovare:
 * [Inbetriebnahme von _**Korrostop4.0**_](Inbetriebnahme)
 * [Features von _**Korrostop4.0**_](Alle-Features)
 * [Handbuch von _**Korrostop4.0**_](Handbuch)
