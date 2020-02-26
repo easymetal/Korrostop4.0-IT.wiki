@@ -31,44 +31,45 @@ Per **E.KO IONISER 1502 / 1503**: (qui a differenza di 1501 vengono **invertiti 
 
 ![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/Explosionszeichnung_1502_small.jpg)
 
-* Schrauben Sie `C1 - LT Kupplung ½“ AG schwarz` in `K3 - 1/2" Anschluss 1` Bitte kontrollieren Sie den Sitz des Dichtringes in `K3 - 1/2" Anschluss 1`
-* Schrauben Sie `C2 – LT Stecker ½“ AG schwarz` in `K4 - 1/2" Anschluss 2` Bitte kontrollieren Sie den Sitz des Dichtringes in `K4 - 1/2" Anschluss 2`
+* Avvitare il `connettore LT AG ½” nera C1` nel `raccordo 1 1/2” K3`. Controllare la posizione dell’anello di tenuta nel `raccordo 1 1/2” K3`. 
+* Avvitare la `spina LT AG ½” nera C2` nel `raccordo 2 1/2” K4`. Controllare la posizione dell’anello di tenuta nel `raccordo 2 1/2” K4`. 
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/1502-Anschluss_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/1502-Anschluss_small.jpg)
 
-* Stecken Sie den Schlauch mit Stufentülle, der das bereits aufbereitete Wasser an die Maschine bringt, an `K1 - Anschlussstutzen Wasser 1` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
-* Stecken Sie den Schlauch mit Stufentülle, der das unaufbereitete Wasser zuführt, an `K2 - Anschlussstutzen Wasser 2` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
+* Inserire il tubo con il beccuccio scalare - che fornisce l’acqua già trattata alla macchina - sulla `manichetta acqua 1 K1` e bloccarlo avvitandolo con il `dado girevole per il beccuccio scalare C8`.
+* Inserire il tubo con il beccuccio scalare - che fornisce l’acqua non trattata - sulla `manichetta acqua 2 K2` e bloccarlo avvitandolo con il `dado girevole per il beccuccio scalare C8`.
 
-Die weiteren Schritte sind für **E.KO IONISER 1501 / 1502 / 1503** gleich:
-* Nehmen Sie das `M1 - Messgerät Korrostop4.0` am `K6 - Griff` und stecken Sie es auf den **E.KO IONISER** bis Sie das Einrasten der Steckverbindungen spüren bzw. hören.
-* Wollen Sie `M1 - Meesgerät Korrostop4.0` über LAN erreichen, stecken Sie den Stecker ihres Netzwerkabels in `K9.3 - Netzwerkstecker`. Für den Anschluss an ihr lokales Netzwerk stimmen Sie sich bitte mit Ihrem firmeninternen IT Experten ab. Für die Kabelführung entfernen Sie mit einer Spitzzange die Sollbruchstellen der vorgefertigten Kabeldurchführungen an der  `K9 - Abdeckung für Erweiterungsstecker`
-* Stecken Sie den Stecker vom `M2 - Steckernetzteil` in die Buchse `K8 - Stromanschluss`  und dann das `M2 - Steckernetzteil` in die Steckdose. Kurz danach wird der Bildschirm aktiv. 
-* Der Zusammenbau ist abgeschlossen. Sie können nun mit [Software und Einstellungen](Software-und-Einstellungen) fortfahren.
+I passi successivi sono gli stessi per **E.KO IONISER 1501 / 1502 / 1503**:
+* Afferrare lo `strumento di misurazione M1 Korrostop4.0 ` per l’ ` impugnatura K6 ` e inserirlo su **E.KO IONISER**, facendolo scattare in posizione in modo udibile e visibile.
+* Per raggiungere lo strumento di `misurazione Korrostop4.0  M1 ` tramite LAN, inserire la spina del proprio cavo di rete nel `connettore di rete K9.3 `. Per il collegamento alla propria rete locale, consultare il reparto IT interno della propria azienda. Per il passaggio dei cavi rimuovere con l’aiuto di una tenaglia a punta lunga i punti di rottura dei passacavi prefabbricati sul coperchio del `connettore di espansione K9 `. 
+* Inserire la `spina di alimentazione M2 ` nella presa di `corrente K8 ` e quindi la `spina di alimentazione M2 ` nella presa. Poco dopo lo schermo si attiva.
+* Il montaggio è concluso. È ora possibile continuare con [Software e impostazioni](Software-e-impostazioni).
 
-# Entfernen von **Korrostop4.0**
+# Rimozione di **Korrostop4.0**
 
-Um **Korrostop4.0** vom **E.KO IONISER** zu lösen, drücken Sie die beiden **EASY-Schnellkupplungen** und ziehen Sie gleichzeitig `M1 - Meesgerät Korrostop4.0` vom **E.KO IONISER** weg. Entfernen Sie niemals die beiden `C7 – Stufentülle 3-stufig 1“ x 25/20/13` bevor die EASY-Schnellkupplungen geöffnet wurden und das `M1 - Meesgerät Korrostop4.0` abgenommen wurde. (Wasseraustritt da Durchfluss)
+Per scollegare **KORROSTOP4.0** da **E.KO IONISER** premere gli **attacchi rapidi EASY** e contemporaneamente staccare il dispositivo di `misurazione KORROSTOP4.0 (M1) ` dal sistema **E.KO IONISER**. 
+Non rimuovere mai i due `beccucci scalari a 3 livelli (C7) ` prima di aver aperto gli attacchi rapidi EASY e staccato il dispositivo di `misurazione KORROSTOP4.0 (M1) ` (fuoriuscita del flusso d’acqua).
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/K4-0_Entfernen_small.jpg)
 
-# Hinweise:
-* Das `M1 - Messgerät Korrostop4.0` ist ausschließlich für den Betrieb in Verbindung mit einem _**E.KO IONISER**_ konzipiert. Der Betrieb von `M1 - Messgerät Korrostop4.0` an anderen Deionisiersystemen ist nicht gestattet. Sollte `M1 - Messgerät Korrostop4.0` in Verbindung mit Fremdprodukten (Deionisiersysteme) widerrechtlich betrieben werden, fallen Lizenzgebühren als nachträglich zu verrechnende Kosten an, die nur in Verbindung mit dem E.KO IONISER 1501/1502/1503 abgedeckt sind.  
-* Betreiben Sie das `M1 - Messgerät Korrostop4.0` in Verbindung mit Fremdprodukten (Deionisiersysteme), verfällt die Gewährleistung. 
-* Beachten Sie alle Vorschriften und firmeninternen Regeln beim Umgang mit Wasser und Strom!
-* Wasser Anschlüsse müssen immer von Professionisten durchgeführt werden. 
-* Strom Anschlüsse müssen immer von Professionisten durchgeführt werden. 
-* Vor dem Betrieb sind alle Anschlüsse auf Dichtheit zu prüfen. Achten Sie besonders auf den Sitz der Dichtringe von `K3 - 1/2" Anschluss 1` und `K4 - 1/2" Anschluss 2`
-* Netzwerkverbindungen müssen von IT Fachpersonal durchgeführt werden um die Integrität des Netzwerks sicherzustellen.
-* Achten Sie darauf, dass das Messgerät immer trocken ist.
-* Die Steckdose für das `M2 - Steckernetzteil` muss so angebracht sein, dass bei einem Wasseraustritt kein Wasser mit der Steckdose in Berührung kommt.
-* Es ist ausschließlich das mitgelieferte `M2 - Steckernetzteil` zu verwenden. Fremdfabrikate funktionieren nicht.
-* Wird das `M1 - Messgerät Korrostop4.0` Gehäuse von **nicht** dafür geschultem Personal geöffnet, verfällt die Gewährleistung.
-* Netzwerkkabel, USB Kabel und SD Karte sind nicht im Lieferumfang enthalten.
-* Der `M3 - USB Stick`, sowie USB Sticks allgemein, sind nicht zum Anstecken an das `M1 - Messgerät Korrostop4.0` gedacht. Dies kann zu unerwarteten Fehlern führen.
-* Verlegen Sie das Kabel von `M2 - Steckernetzteil` und alle Schläuche zum 'M1 - Messgerät Korrostop4.0' so, dass Mitarbeiter nicht darüber stolpern können. Das Kabel darf nicht gemeinsam mit anderen Netzspannung führenden Kabeln verlegt werden.
-* Wenn Sie Störungen feststellen (z.B. Wasseraustritt, mechanische Defekte am Gehäuse oder anderen Komponenten) dürfen Sie **Korrostop4.0** in keinem Fall weiter betreiben.
+# Note:
+* Il dispositivo di misurazione KORROSTOP4.0 è esclusivamente progettato per l’utilizzo con un sistema E.KO IONISER. Non è consentito l’utilizzo di KORROSTOP4.0 con altri sistemi di deionizzazione. Qualora KORROSTOP4.0 venga indebitamente utilizzato con prodotti (sistemi di deionizzazione) di altri fornitori, saranno addebitati a posteriori i costi relativi ai diritti di licenza che risultano coperti solo in caso di utilizzo con E.KO IONISER 1501/1502/1503. 
+* La garanzia decade qualora KORROSTOP4.0 venga utilizzato con prodotti (sistemi di deionizzazione) di altri fornitori. 
+* Acqua e corrente elettrica devono essere utilizzate nel rispetto di tutte le normative e dei regolamenti aziendali!
+* Gli allacciamenti di acqua e corrente elettrica devono essere sempre eseguiti da professionisti.
+* Prima della messa in funzione controllare la tenuta stagna di tutti i raccordi. Prestare particolare attenzione alla tenuta delle guarnizioni del `raccordo 1 da 1/2“ (K3)` e `raccordo 2 da 1/2“ (K4)`.
+* I collegamenti di rete devono essere eseguiti da personale IT specializzato e deve essere garantita l’integrità della rete.
+* Accertarsi che il dispositivo di misurazione sia sempre asciutto.
+* La presa per la `spina di alimentazione (M2)` deve essere montata in modo tale da non venire mai in contatto con acqua in caso di fuoriuscita di quest’ultima.
+* Utilizzare esclusivamente la `spina di alimentazione (M2)` fornita in dotazione. Eventuali prodotti di terzi non funzionano.
+* La garanzia decade qualora la struttura esterna del dispositivo di `misurazione KORROSTOP4.0 (M1)` venga aperta da personale non appositamente formato.
+* Il cavo di rete, il cavo USB e la scheda SD non sono forniti in dotazione.
+* La `chiavetta USB (M3)`, e in generale qualunque chiavetta USB, non è destinata ad essere inserita nel dispositivo di `misurazione KORROSTOP4.0 (M1)`. Ciò può causare danni imprevisti.
+* Posare il cavo della `spina di alimentazione (M2)` e tutti i tubi flessibili collegati al dispositivo di `misurazione KORROSTOP4.0 (M1)` in modo da non causare pericolo di inciampo per il personale. Il cavo non deve essere posato insieme ad altri cavi conduttori di tensione.
+* In caso di anomalie (ad es. fuoriuscita d’acqua, difetti meccanici della struttura esterna ecc.) interrompere assolutamente l’utilizzo di KORROSTOP4.0. Con i componenti del kit di raccordo è possibile continuare ad utilizzare la macchina fino alla sostituzione di KORROSTOP4.0.
 
-# Mögliche Fehler und Ursachen:
-* `K5 - Touch Bildschirm` bleibt schwarz: Prüfen Sie ob die `K9.1 - Betriebsanzeige` leuchtet. Wenn nicht, hat das Messgerät keinen Strom. Mögliche Ursachen: Die Steckdose führt keinen Strom (oder die Netzspannung entspricht nicht der Spezifikation) oder das `M2 - Steckernetzteil` ist defekt. Ist beides nicht der Fall, ist das Messgerät defekt und muss ausgetauscht werden. Eine weitere mögliche Ursache kann sein, dass das `M2 - Steckernetzteil` von 'M1 - Messgerät Korrostop4.0' nicht ordnungsgemäß eingesteckt wurde. Stecken Sie den Stecker vollständig in die 'Buchse'.
-* Wasseraustritt aus `K1 - Anschlussstutzen Wasser 1` oder `K2 - Anschlussstutzen Wasser 2`: die Dichtung sitzt nicht ordnungsgemäß oder fehlt. Die Verschraubung wurde nicht fest genug angezogen.
-* Wasseraustritt aus `K3 - 1/2" Anschluss 1` oder `K4 - 1/2" Anschluss 2`: die Dichtung sitzt nicht ordnungsgemäß oder fehlt. Die Verschraubung wurde nicht fest genug angezogen. Verschrauben sollten nicht mit einer Wasserpumpenzange festgezogen werden.
+# Possibili anomalie e cause:
+* Lo `schermo touch (K5)` non si accende: controllare se l’`indicatore d’esercizio (K9.1)` è acceso. Se è spento significa che il dispositivo di misurazione non riceve corrente. Possibili cause: la presa non fornisce corrente (forse la tensione di rete non corrisponde alle specifiche) oppure la `spina di alimentazione (M2)` è difettosa. Se la presa e la spina funzionano correttamente, significa che il dispositivo di misurazione è difettoso e deve essere sostituito. Altre possibili cause: la `spina di alimentazione (M2)` del dispositivo di `misurazione KORROSTOP4.0 (M1)` non è inserita correttamente. Inserire a fondo la spina nella presa.
+* Fuoriuscita d’acqua dalla `bocchetta di raccordo acqua 1 (K1)` o dalla `bocchetta di raccordo acqua 2 (K2)`: la guarnizione non è posizionata correttamente o manca.  I collegamenti non sono serrati abbastanza strettamente.
+* Fuoriuscita d’acqua dal `raccordo 1 da 1/2“ (K3)` o dal `raccordo 2 da 1/2“ (K4)`: la guarnizione non è posizionata correttamente o manca. I collegamenti non sono serrati abbastanza strettamente.
+Non serrare i collegamenti a vita con un giratubi!
