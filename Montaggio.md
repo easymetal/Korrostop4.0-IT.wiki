@@ -50,7 +50,7 @@ I passi successivi sono gli stessi per **E.KO IONISER 1501 / 1502 / 1503**:
 Per scollegare **KORROSTOP4.0** da **E.KO IONISER** premere gli **attacchi rapidi EASY** e contemporaneamente staccare il dispositivo di `misurazione KORROSTOP4.0 (M1) ` dal sistema **E.KO IONISER**. 
 Non rimuovere mai i due `beccucci scalari a 3 livelli (C7) ` prima di aver aperto gli attacchi rapidi EASY e staccato il dispositivo di `misurazione KORROSTOP4.0 (M1) ` (fuoriuscita del flusso d’acqua).
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/K4-0_Entfernen_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/K4-0_Entfernen_small-IT.jpg)
 
 # Note:
 * Il dispositivo di misurazione KORROSTOP4.0 è esclusivamente progettato per l’utilizzo con un sistema E.KO IONISER. Non è consentito l’utilizzo di KORROSTOP4.0 con altri sistemi di deionizzazione. Qualora KORROSTOP4.0 venga indebitamente utilizzato con prodotti (sistemi di deionizzazione) di altri fornitori, saranno addebitati a posteriori i costi relativi ai diritti di licenza che risultano coperti solo in caso di utilizzo con E.KO IONISER 1501/1502/1503. 
