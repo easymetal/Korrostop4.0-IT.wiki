@@ -16,152 +16,152 @@ Un’analisi continua della qualità dell’acqua è indispensabile per garantir
 
 > Consigliato quale complemento alla serie [_**E.KO IONISER**_](https://www.easymetal.com/it/prodotti/eko-ioniser/settori-di-utilizzo.html) di [_**easymetal**_](https://www.easymetal.com/).
 
-## Besondere Merkmale
+## Caratteristiche particolari
 
-* Kompatibel mit **allen EDM Maschinen**
-* **Alle** zum Anschluss benötigten **Komponenten** sind im _**Korrostop4.0** Measuring Kit_ bzw. im _**Connect4** Connection Kit_ **enthalten**
-* **Plug & Play** durch **EASY-Schnellkupplungen**
-* Schneller und einfacher **Tausch des E.KO IONISER auch während des Betriebes möglich**
-* **Hohe Flexibilität** und **einfache Handhabung**
-* Nur **als einfaches Messgerät** zu verwenden oder als **Industrie 4.0** fähiges Gerät zur **Automatisierung** Ihrer Produktion
-* Visualisierung der **Wasserqualität**, **Temperatur** und **Durchfluss**, sowie **Wasserqualität** des _**E.KO IONISER**_
-* **Standalone Betrieb** oder Betrieb im **Lokalen Netzwerk** bzw. im **Internet** möglich
-* **Cloud Anbindung** ist in Vorbereitung
-* **Modernste Kommunikationskanäle** für Ihre **Prozessoptimierung**
-* Anbindung an Ihre Automatisierung via **Netzwerk** und / oder direkt über Signalleitungen an eine **SPS**
-* **Ansteuerung externer Geräte** möglich. Z.B. Warnleuchten usw. oder zur Prozessoptimierung
-* Zustände und Störungen der Anlage werden **optimal überwacht** und tragen zu Ihrer **Prozessoptimierung** bei
-* **Ansprechende Optik**
-* Wählen Sie selbst zwischen **verschiedenen Darstellungen** der Daten
-* Eine **Balkenanzeige** und ein **Ampelsystem** erleichtert die schnelle Übersicht
-* Die Bedienung erfolgt bequem per resistiven **Touchscreen** oder **Drehgeber**
+* Compatibile con **tutte le macchine EDM** 
+* **Tutte le parti** necessarie per il collegamento sono contenute nel kit di misurazione **Korrostop4.0** o nel kit di collegamento **Connect4**  
+* **Plug & Play** con i **giunti rapidi EASY** 
+* **Sostituzione** semplice e veloce **di E.KO IONISER possibile anche durante il funzionamento** 
+* **Flessibilità elevata e utilizzo semplice **
+* Da utilizzare solo **come semplice strumento di misurazione** oppure come dispositivo conforme a **Industria 4.0** per l’**automazione** della produzione
+* Visualizzazione di **qualità dell’acqua, temperatura** e **portata**, nonché **qualità dell’acqua** di  _**E.KO IONISER**_
+* **Funzionamento autonomo** o nella **rete locale** e su **Internet**
+* **Connessione cloud** al momento in preparazione
+* **Canali di comunicazione moderni** per **l’ottimizzazione dei propri processi** 
+* Collegamento alla propria automazione tramite **rete** e/o direttamente tramite linee di trasmissione dei dati agli apparecchi di comando a memoria programmabile **ACMP** 
+* È possibile il **controllo di dispositivi esterni**. Ad es. spie di segnalazione ecc. o per l’ottimizzazione dei processi
+* Gli stati e le anomalie dell’impianto vengono **monitorati in maniera ottimale** e contribuiscono **all’ottimizzazione dei propri processi**
+* **Design attraente**
+* È possibile selezionare a piacere **diverse rappresentazioni** dei dati
+* Una **barra di scorrimento** e un **sistema a semaforo** garantiscono una rapida panoramica
+* L’utilizzo avviene comodamente tramite il robusto **touchscreen** o tramite il **selettore girevole** 
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Technische Features
+# Funzionalità tecniche
 
 ## Hardware
-* Hohe Lebenserwartung da keine beweglichen Teile (wie z.B. Ventilator - ausgenommen Durchflusssensor)
-* Resistiver **Touchscreen**
-* **Drehgeber** (Dreh- und Drückbedienung)
-* 1 **SD Karten Slot** (Datenlogging, Webseiten, Updates)
-* Diverse **LED's**: Eine Betriebs LED, 2 LED's zur Statusanzeige und 2 LED's für die USB Datenübertragung und 2 LED's am Netzwerkstecker
-* **WLAN** (selbst als **Accesspoint** und / oder **Wifi** über externen Accesspoint)
-* **LAN** 10/100 Mbit (Ethernet, RJ45 Buchse)
-* 2 x **SPS** Ausgang bis 70V/30mA mit zusätzlichen 5.3V/250mA Ausgang (unabgesichert)
-* Externes **Steckernetzteil** (galvanisch getrennt)
-* **USB - Seriell** Anschluss zur Datenabfrage (nicht für USB Sticks verwendbar)
-* **Reset**taster
-* Wartungstaster
-* 1 x **Temperatursensor** für die Wassertemperatur
-* **2 x Leitwertsensoren** (Ein- & Ausgang)
-* 1 x **Durchfluss** Sensor
-* **Echtzeituhr** mit SuperCap **Pufferung** (für bis zu einem Monat stromlos)
-* Vorbereitung für zukünftige **E.KO IONISER** **Erkennung**
-* Erweiterungsmöglichkeiten über einen **Expansionsslot** (wird nach Absprache mit _**easymetal**_ bestückt)
-* Leistungsfähiger **Dual Core Prozessor** 2 mal **240MHz/16MB** RAM/EEPROM.
-* **Interner Temperatursensor** zur Messung der Temperatur der Elektronik
-* Simulator für Automatisierungstests und Softwareentwicklung verfügbar (nicht im Lieferumfang)
+* Elevata durata in quanto non vi sono parti mobili (ad es. un ventilatore - ad eccezione del sensore di portata)
+* Robusto **touchscreen**
+* **Selettore girevole** (funzionamento a pressione e rotazione)
+* **1 slot per schede SD** (registrazione di dati, siti web, aggiornamenti)
+* Vari **LED**: un LED di funzionamento, 2 LED di indicazione di stato, 2 LED per il trasferimento dei dati USB e 2 LED sulla presa di rete
+* **WLAN** (come **Accesspoint** e/o **Wi-Fi** tramite Accesspoint esterno)
+* **LAN** 10/100 Mbit (Ethernet, presa RJ45)
+* 2 uscite **ACMP** fino a 70 V/30 mA con un’altra uscita 5,3 V/250 mA (non protetta)
+* **Spina di alimentazione** esterna (isolata galvanicamente)
+* **USB Serial** Collegamento per la richiesta di dati (non utilizzabile con chiavette USB)
+* Pulsante di **reset**
+* Pulsante di manutenzione
+* **1 sensore di temperatura** per la temperatura dell’acqua
+* **2 sensori di conduttanza** (entrata e uscita)
+* **1 sensore di portata**
+* **Orologio in tempo reale** con **buffering** SuperCap (funzionamento senza corrente per almeno un mese)
+* Preparazione per il **riconoscimento** di futuri **E.KO IONISER**
+* Possibilità di ampliamento tramite uno **slot di espansione** (fornito previo accordo con **easymetal**)
+* Potente **processore dual core** 2 **240 MHz / 16 MB** RAM/EEPROM.
+* **Sensore di temperatura interno** per la misurazione della temperatura dell’elettronica
+* È disponibile un simulatore per test di automazione e sviluppo di software (non contenuto della fornitura)
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
 ## Software
-* **Betriebssystem**: basierend auf freeRTOS
+* **Sistema operativo**: basato su freeRTOS
 * TCP/IP Stack
-* Integrierter **WEB Server** mit aktiven Seiten und Erweiterungsmöglichkeiten
-* eigene Webseiten auf SD Karten - derzeit in Vorbereitung
-* Integrierter **REST Server** (Zur Einbindung der Telemetrie Daten in Business Anwendungen)
-* **SD Karten Logging** (bis zu 2 GB) 
-* **UTC Zeit Logging**
-* **Echtzeituhr** (Integration in die Betriebszeit)
-* **Zeitsynchronisierung** über Internet (Integration in die Betriebszeit)
-* **Zeitzonen** nach Posix Standards
-* Schnellwahl von wichtigen Zeitzonen
-* **automatische Sommer/Winterzeit** Umstellung
-* Datum Zeit Einstellungen (Darstellung, Zeitserver, ...)
-* Transparente **Hardware Prüfung** beim Start
-* **Verschiedene Darstellungsmodi** der Daten: **Grafisch**, **Text** und **Zeitverlauf**
-* Systemübersichten bzw. **Management Informationen**
-* Exzessive **Konfigurierbarkeit**
-* **Sprachen** (bis zu 12 verschiedene Sprachen werden unterstützt)
-* Konfigurierbare **Alarmwerte bzw. Farbsystem **
-* **Programmierbare SPS Ausgänge**
-* Benutzerverwaltung mit **bis zu 6 Benutzer **
-* **Rollensystem**: Setup, Benutzeradmin, Consolen (USB Seriell)
-* **Einstellbarer Gerätename** zur besseren zentralen Verwaltung und Identifizierung von Geräten
-* **Ablaufdemos** (zur Demonstration und zu Testzwecken)
-* **Simmulator** für Software Entwickler und Prozessautmatisierer
-* Anpassbar an **verschiedene _E.KO IONISER_** (automatische Erkennung in Vorbereitung)
-* **Zeitintervalle** für History und Logging **einstellbar**
-* Haupt- bzw. **Startbildschirm** frei wählbar / Konfigurierbar
-* **Helligkeit** und Abschaltzeit des Bildschirms einstellbar
-* **Kalibrieren** des Touchdisplays
-* **Bedienelemente separat abschaltbar** (Touchscreen, Drehgeber, USB-Seriell Konsole - entweder Touch oder Drehgeber muss aktiv bleiben)
-* **Einheiten einstellbar** (°Celsius / Fahrenheit / µSiemens/cm / Ohm)
-* **Rücksetzbar** auf Auslieferungseinstellungen
-* **Aktionen** über Oberfläche wie Restart, Login, Logout
-* Darstellung von **internen Informationen** (Bootinformationen, SD Karten Verzeichnis, Internes EEPROM Verzeichnis, laufende Tasks)
-* **Messinformationen** (Darstellung aller internen Messwerte)
-* **Virtuelle Tastaturen** (Aphanumerisch, Passwort, Ganzzahl, Dezimalzahl, Datum, Zeit, IP Adresse, ...)
-* **Netzwerk**: Jeder Kanal für sich Konfigurierbar (eigener Hostname oder Devicename, statische IP Adressen, Gateway, Netzmaske oder DCHP Server bzw. Client)
-* **WiFi Scan** mit AP Auswahl zur einfacheren Konfiguration.
-* **Textkonsole** kann über USB Serial via Terminalemulation bedient werden. Es stehen Befehle zu Datenabfrage und Systembefehle zur Verfügung
+* **Server WEB** integrato con pagine attive e possibilità di ampliamento
+* Alcuni siti web su schede SD - al momento in fase di elaborazione
+* **REST server** integrato (per l’integrazione di dati di telemetria in applicazioni di business)
+* **Registrazione schede SD** (fino a 2 GB) 
+* **Registrazione ora UTC**
+* **Orologio in tempo reale** (integrazione nel tempo di funzionamento)
+* **Sincronizzazione dell’ora** tramite Internet (integrazione nel tempo di funzionamento)
+* **Fusi orari** secondo gli standard Posix
+* Scelta rapida dei più importanti fusi orari
+* Correzione **ora solare e ora legale automatica**
+* Impostazioni data e ora (rappresentazione, server di riferimento ora, ...)
+* Chiara **verifica dell’hardware** all’avvio
+* **Diverse rappresentazioni** dei dati: **Con grafici, testo** e **sviluppo nel corso del tempo** 
+* Panoramiche del sistema e **informazioni di gestione** 
+* Ampia **configurabilità **
+* **Lingue** (sono supportate fino a 12 lingue diverse)
+* **Valori di allerta e sistema di colore ** configurabili
+* **Uscite ACMP programmabili**
+* Gestione utenti con **un massimo di 6 utenti **
+* **Sistema rotante**: set-up, gestione utenti, console (USB Serial)
+* **Il nome del dispositivo può essere modificato** per migliorare la gestione e l’identificazione dei dispositivi
+* **Modalità demo** (per dimostrazioni e prove)
+* **Simulatore** per le persone incaricate dello sviluppo del software e dell’automazione dei processi
+* Adattabile a **diversi E.KO IONISER** (al momento stiamo lavorando al riconoscimento automatico)
+* **L’intervallo di tempo** per le cronologie e le registrazioni **può essere modificato** 
+* La schermata principale e la **schermata di avvio** sono selezionabili/configurabili a piacere
+* **La luminosità** e il tempo di arresto dello schermo possono essere modificati
+* **Calibrazione** del display touch
+* **Gli elementi di comando possono essere spenti separatamente** (touchscreen, selettore girevole, USB Serial, console - il touch o il selettore girevole deve rimanere attivo)
+* **L’unità è regolabile** (°Celsius / Fahrenheit / µSiemens/cm / Ohm)
+* **Ripristinabile** alle impostazioni di fabbrica
+* Le **azioni** vengono eseguite tramite interfaccia, come riavvio, login, logout
+* Rappresentazione di **informazioni interne** (informazione di boot, directory schede SD, directory EEPROM interna, compiti in corso)
+* **Informazioni sulle valutazioni** (rappresentazione di tutti i valori di misurazione interni)
+* **Tastiere virtuali** (alfanumeriche, password, numeri interi, numeri decimali, data, ora, indirizzo IP, ...)
+* **Rete**: ogni canale può essere configurato separatamente (nome host o nome dispositivo propri, indirizzi IP statici, gateway, maschera di rete o server DCHP e Client)
+* **Scansione Wi-Fi** con selezione AP per semplificare la configurazione.
+* La **console di testo** può essere gestita tramite USB Serial con emulazione di terminale. Sono disponibili comandi per la consultazione dei dati e comandi per il sistema
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Physikalische Eigenschaften
+# Caratteristiche fisiche
 
-Eigenschaft|Wert _1)_
+Caratteristica|Valore _1)_
 -|-
-Abmessungen _2)_|Breite=**235mm**, Höhe=**212mm**, Tiefe=**125mm**
-Steckplatz USB Stick|Breite=**17mm**, Höhe=**38mm**, Tiefe=**23mm**
-Material|**ABS, Glasfaser verstärkt** _3)_
-Lagertemperatur|**5°C** bis **70°C**
-Betriebstemperatur|**5°C** bis **50°C**
-Luftfeuchtigkeit _4)_|**10%** bis **90%** relative Luftfeuchtigkeit
-Wasseranschlüsse|**4** _5)_
-Maximaler messbarer Durchfluss|**0 L/min** bis **25 L/min**
-Maximaler Wasserdruck|**6 bar** (_**ToDo easymetal**_)
-> 1. : Beachten Sie bitte, dass die limitierende Faktoren nicht **Korrostop4.0** vorgibt, sondern ihre EDM-Maschine und der **E.KO IONISER** bzw. deren Betriebsparameter!
-> 1. : ohne Anschlüsse
-> 1. : für Anschlüsse wurden diverse modernste Materialien verwendet
-> 1. : Lagerung und Betrieb
-> 1. : Ein-&Ausgang zu Maschine und Ein-&Ausgang zu _**E.KO IONISER**_
+Dimensioni _2)_|Larghezza=**235mm**, altezza=**212mm**, profondità=**125mm**
+Slot per chiavetta USB|Larghezza=**17mm**, altezza=**38mm**, profondità=**23mm**
+Materiale|**ABS, fibra di vetro rinforzata ** _3)_
+Temperatura di stoccaggio|da **5°C** a **70°C**
+Temperatura d’esercizio|da **5°C** a **50°C**
+Umidità dell’aria _4)_|umidità relativa da **10%** a **90%**
+Raccordi acqua|**4** _5)_
+Portata massima misurabile|da **0 L/min** a **25 L/min**
+Pressione idrica massima|**6 bar** (_**ToDo easymetal**_)
+> 1. : Nota: i fattori limitanti non dipendono da **Korrostop4.0**, bensì dalla macchina EDM, dal relativo **E.KO IONISER** e dai loro parametri di funzionamento!
+> 1. : senza raccordi
+> 1. : per i raccordi sono stati utilizzati vari materiali d’avanguardia
+> 1. : stoccaggio e funzionamento
+> 1. : Entrata e uscita dalla macchina ed entrata e uscita da _**E.KO IONISER**_
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Elektrische Eigenschaften
+# Caratteristiche elettriche
 
-Bereich|Eigenschaft|Wert
+Campo|Caratteristica|Valore
 -|-|-
-Steckernetzteil|Eingangsspannung|**230 VAC +/- 6/10 %** 
-Steckernetzteil|Maximale Stromaufnahme|**300mA**
-Steckernetzteil|Frequenz|**50/60 Hz**
-SPS Anbindung|Kanäle|**2** (**potentialfrei**), galvanisch getrennt, max. 70V/20mA
-SPS Anbindung|Schaltelement|**Optokoppler ILD213T** _1)_
-SPS Anbindung|Max.Spannung|**je Kanal** bis **70V**
-SPS Anbindung|Max.Strom Dauer|**je Kanal** bis **20mA**
-SPS Anbindung|Max.Strom Peak|**je Kanal** bis **30mA**
-> 1. : Zum Optokoppler ILD213T siehe auch [Datenblatt](https://www.vishay.com/docs/83647/ild205t.pdf))
+Spina di alimentazione|Tensione di ingresso|**230 VAC +/- 6/10 %** 
+Spina di alimentazione|Corrente assorbita massima|**300mA**
+Spina di alimentazione|Frequenza|**50/60 Hz**
+Collegamento agli apparecchi di comando a memoria programmabile (ACMP)|Canali|**2** (**a potenziale zero**), isolati galvanicamente, massimo 70 V / 20 
+Collegamento agli apparecchi di comando a memoria programmabile (ACMP)|Dispositivo di commutazione|**Optoisolatore ILD213T** _1)_
+Collegamento agli apparecchi di comando a memoria programmabile (ACMP)|Tensione massima|**par canale** fino a **70V**
+Collegamento agli apparecchi di comando a memoria programmabile (ACMP)|Durata corrente elettrica massima|**par canale** fino a **20mA**
+Collegamento agli apparecchi di comando a memoria programmabile (ACMP)|Valore massimo di picco corrente elettrica|**par canale** fino a **30mA**
+> 1. : per l’optoisolatore ILD213T vedere anche [Scheda tecnica](https://www.vishay.com/docs/83647/ild205t.pdf))
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Anbindung Eigenschaften
+# Caratteristiche collegamento
 
-WLAN|Wert
+WLAN|Valore
 -|-
-Access Point| bis zu 4 Connections
-Station| 1 Connection zu Access Point
-Besonderheiten| Access Point, Station und Netzwerk Scan gleichzeitig
-Besonderheiten| Wenn Station Connection fehlgeschlagen, kein Netzwerk Scan möglich
-Modis|WPA / WPA2 / PSK
-Standards|802.11 b/g/n (802.11n up to 150 Mbps)
-Frequenzbereich|2.4 GHz ~ 2.5 GHz (2412 - 2484 MHz)
+Access Point| fino a 4 connessioni
+Stazione| 1 connessione all’Access Point
+Particolarità| Access Point, stazione e scansione rete simultanei
+Particolarità| Se la connessione alla stazione non avviene, non è possibile effettuare la scansione della rete
+Modalità|WPA / WPA2 / PSK
+Standard|802.11 b/g/n (802.11n fino a 150 Mbps)
+Campo di frequenza|2.4 GHz ~ 2.5 GHz (2412 - 2484 MHz)
 
-[Zum Verzeichnis](#verzeichnis)
-> Die hier angeführten Werte beziehen sich auf den Betrieb der WLAN Antenne ohne Gehäuse. Je nachdem welche Komponten zwischen der WLAN Antenne und Ihrem Empfangs- Sendegerät liegen (z.B. der Bildschirm oder Wasserrohre) werden diese Werte deutlich reduziert.
+[Vai all’indice](#Indice)
+> I valori qui indicati riguardano il funzionamento dell’antenna WLAN senza involucro. In presenza di componenti tra l’antenna WLAN e il dispositivo di trasmissione e ricezione usato (ad es. schermo o tubo dell’acqua), i valori si riducono significativamente.
 
-WLAN Standard|Transfer|Sensitivity
+Standard WLAN|Trasferimento|Sensitività
 -|-|-
 11b|1 Mbps     |–98 dBm
 11b|11 Mbps    |–89 dBm
@@ -172,74 +172,74 @@ WLAN Standard|Transfer|Sensitivity
 11n|HT40, MCS0 |–89 dBm
 11n|HT40, MCS7 |–69 dBm
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-WLAN Standard|Transfer|Adjacent channel rejection
+Standard WLAN|Trasferimento|Adjacent channel rejection
 -|-|-
 11g|6 Mbps    |31 dB
 11g|54 Mbps   |14 dB
 11n|HT20, MCS0|31 dB
 11n|HT20, MCS7|13 dB
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-LAN|Wert
+LAN|Valore
 -|-
-Anschluss|RJ45 Buchse
-Datentransfer|10 MBit / 100 MBit
-Visualisierung|Link und Datentrasfer LED
-Compliant with|IEEE802.3/802.3u (Fast Ethernet)
-Compliant with|Compliant with ISO 802-3/IEEE 802.3 (10BASE-T)
+Porta|Presa RJ45
+Trasferimento di dati|10 MBit / 100 MBit
+Visualizzazione|Link e trasferimento di dati LED
+Compatibile con|IEEE802.3/802.3u (Fast Ethernet)
+Compatibile con|Compatibile con ISO 802-3/IEEE 802.3 (10BASE-T)
 ESD|HBM ESD Performance per JEDEC JESD22-A114 Class 3A
 ESD|IEC61000-4-2 Contact Discharge ESD Performance (Note 5-5) +/-8kV
 ESD|IEC61000-4-2 Air-Gap Discharge ESD Performance (Note 5-5) +/-15kV
 ESD|Latch-up Performance per EIA/JESD +/-150mA
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-USB Serial|Wert
+USB Serial|Valore
 -|-
-Buchse|Micro-USB-B
-Buchse Besonderheiten|ID-Signal an Masse
-Serial Konfiguration|115200 Baud, Databits=8, Stopbit=1, Parity=NONE, Flow=XON/XOFF
-Serial Terminal|VT100 POSIX kompatibel
+Presa|Micro-USB-B
+Particolarità presa|Segnale ID a massa
+Configurazione Serial|115200 Baud, Databits=8, Stopbit=1, Parity=NONE, Flow=XON/XOFF
+Terminale Serial|Compatibile VT100 POSIX
 Chip|FT231X
-Treiber| siehe https://www.ftdichip.com/Drivers/D2XX.htm
-Kabellänge| maximal 1200mm _1)_
-USB Modus| kompatibel mit USB 2.0 Spezifikation
-> 1. : USB Kabel nicht im Lieferumfang enthalten
+Driver| vedere https://www.ftdichip.com/Drivers/D2XX.htm
+Lunghezza cavo| massimo 1200mm _1)_
+Modalità USB| compatibile con specifica USB 2.0
+> 1. : cavo USB non fornito in dotazione
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Messgenauigkeit und Messbereich
+# Precisione e campo di misurazione
 
-Sensor|Einheit|Min|Max|Abweichung
+Sensore|Unità|Minimo|Massimo|Divergenza
 -|-|-|-|-
-Wasser Leitwert Eingang|µSiemens/cm|0,1|50,0 |**<+-5%** 
-Wasser Leitwert Ausgang|µSiemens/cm|0,1|5,0 |**<+-2,5%**
-Wasser Temperatur|°C|5|60|**<+-0,1** _1)_
-Durchfluss|Liter/min|0|25|**< +-10%**
-Wasserqualität des _**E.KO IONISER**_|%|0|100|--
-> 1. : Offsetfehler < 2°C
+Ingresso conduttanza acqua|µSiemens/cm|0,1|50,0 |**<+-5%** 
+Uscita conduttanza acqua|µSiemens/cm|0,1|5,0 |**<+-2,5%**
+Temperatura dell’acqua|°C|5|60|**<+-0,1** _1)_
+Portata|litri/min|0|25|**< +-10%**
+Qualità dell’acqua di _**E.KO IONISER**_|%|0|100|--
+> 1. : Errore offset < 2°C
 
-[Zum Verzeichnis](#verzeichnis)
+[Vai all’indice](#Indice)
 
-# Anwendungen
-Access Point|WiFi|LAN|USB Serial|SPS Signal|Anwendungsfall
+# Utilizzi
+Access Point|Wi-Fi|LAN|USB Serial|Segnale ACMP|Caso di utilizzo
 -|-|-|-|-|-
-`X`|`-`|`-`|`-`|`-`|Messdaten Anzeige am Smartphone, Laptop, Tablett
-`-`|`X`|`X`|`m`|`X`|Zentrale Überwachung im Unternehmen
-`-`|`X`|`X`|`m`|`X`|Zentrale Überwachung von Heimarbeitsplatz (Firmen LAN muss entsprechend konfiguriert werden)
-`-`|`X`|`X`|`m`|`X`|Einbinden in Unternehmens IT (Business Anwendungen)
-`-`|`X`|`X`|`m`|`X`|Prozesssicherheit
-`-`|`X`|`X`|`m`|`X`|Integration in Prozesssteuerung
-`m`|`-`|`-`|`X`|`-`|Add Hoc Datenabfrage mit Laptop
-`m`|`m`|`m`|`X`|`m`|Fehlersuche
-`X`|`X`|`X`|`X`|`X`|Programmierung & testen von Eigenentwicklungen (hier ist USB seriell das Tool der Wahl)
-`-`|`-`|`-`|`X`|`X`|Netzanbindungen nicht möglich oder unerwünscht
-> Legende:
-> * `-` : Nicht möglich
-> * `X` : Empfohlene Möglichkeit
-> * `m` : Möglich, aber nicht empfohlen 
+`X`|`-`|`-`|`-`|`-`|Visualizzazione dati di misurazione su smartphone, computer portatile, tablet
+`-`|`X`|`X`|`m`|`X`|Controllo centralizzato nell’azienda
+`-`|`X`|`X`|`m`|`X`|Controllo centralizzato del posto di lavoro a domicilio (LAN dell’azienda deve essere configurato corrispondentemente)
+`-`|`X`|`X`|`m`|`X`|Integrazione nell’IT dell’azienda (applicazioni di business)
+`-`|`X`|`X`|`m`|`X`|Sicurezza di processo
+`-`|`X`|`X`|`m`|`X`|Integrazione nel controllo di processo
+`m`|`-`|`-`|`X`|`-`|Consultazione di dati ad hoc su computer portatile
+`m`|`m`|`m`|`X`|`m`|Ricerca errore
+`X`|`X`|`X`|`X`|`X`|Programmazione e test degli sviluppi elaborati per proprio conto (qui USB Serial è lo strumento di scelta)
+`-`|`-`|`-`|`X`|`X`|Collegamenti di rete non possibili o non desiderati
+> Legenda:
+> * `-` : Non possibile
+> * `X` : Possibilità consigliata
+> * `m` : Possibile, ma non consigliato
 
-[Zum Verzeichnis](#Verzeichnis)
+[Vai all’indice](#Indice)
