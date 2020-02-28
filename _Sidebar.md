@@ -52,7 +52,7 @@
 1. [USB Serial](APPENDICE-USB-Serial) _(in costruzione)_
 1. [Fusi orari](APPENDICE-Fusi-orari)
 
-#### [Versioni](Versioni) _(in costruzione)_
+#### [Versioni](Versioni)
 ---
 #### [Manuale IT](Manuale-IT) _(in costruzione)_
 ---
