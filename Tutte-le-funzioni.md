@@ -12,7 +12,7 @@ Un’analisi continua della qualità dell’acqua è indispensabile per garantir
 * [Caratteristiche elettriche](#Caratteristiche-elettriche) Specifiche dei valori elettrici di _**Korrostop4.0**_
 * [Caratteristiche per la connessione](#Caratteristiche-per-la-connessione) Specifiche WLAN, LAN, USB
 * [Precisione e campo di misurazione](#Precisione-e-campo-di-misurazione) Specifiche relative al campo di misurazione e alla divergenza massima
-* [Applicazioni](#Applicazioni) Tabella con casi di applicazione e connessione dati
+* [Utilizzi](#Utilizzi) Tabella con casi di applicazione e connessione dati
 
 > Consigliato quale complemento alla serie [_**E.KO IONISER**_](https://www.easymetal.com/it/prodotti/eko-ioniser/settori-di-utilizzo.html) di [_**easymetal**_](https://www.easymetal.com/).
 
