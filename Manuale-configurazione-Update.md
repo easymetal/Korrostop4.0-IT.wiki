@@ -15,7 +15,7 @@ Il software viene regolarmente aggiornato e ampliato. È stato previsto un mecca
 ## Come avvengono le notifiche di nuovi aggiornamenti?
 * È possibile verificare se esistono nuovi aggiornamenti tramite **Korrostop**. 
 * Se esistono nuove versioni, sul touchscreen di **E.KO IONISER** viene visualizzata una nota.
-* Sul sito web [**easymetal**](https://www.easymetal.com/) e su [GitHub](https://github.com/easymetal/Korrostop4.0-IT/) al link [Versioni](Versioni).
+* Sul sito web [**easymetal**](https://www.easymetal.com/it.html) e su [GitHub](https://github.com/easymetal/Korrostop4.0-IT/) al link [Versioni](Versioni).
 * Naturalmente, anche i **rivenditori** vengono notificati in merito ai nuovi aggiornamenti.
 
 ## Come funziona un aggiornamento
