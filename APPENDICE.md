@@ -1,6 +1,6 @@
 Qui si trovano informazioni più dettagliate sui singoli temi.
 
-1.  1. [Tastiere virtuali](APPENDICE-Tastiere-virtuali) Come funzionano le “tastiere virtuali” 
+1.  [Tastiere virtuali](APPENDICE-Tastiere-virtuali) Come funzionano le “tastiere virtuali” 
     1. [Immissione numerica](APPENDICE-Immissioni-numeriche) Immissione di dati basati su cifre primarie
     1. [Immissione di testo](APPENDICE-Immissioni-di-testo) Immissione di dati basati su testo
 1. [Schede SD](APPENDICE-Schede-SD) Quali schede SD sono supportate, come preparare una scheda SD
