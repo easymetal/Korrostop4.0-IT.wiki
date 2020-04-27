@@ -71,7 +71,7 @@ Existing device names will be changed automatically. An input validation was add
 
 **Time for updates**: Several minutes depending on your internet connection.
 
-[Back](#all-versions)
+[Precedente](#all-versions)
 
 ---
 
