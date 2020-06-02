@@ -26,8 +26,18 @@ La versione dello schermo viene abbreviata in **HMI** (vale a dire **H**uman **M
 ### 4. La documentazione
 La documentazione è provvista solo di un numero di versione principale e un sottonumero di versione. La versione attuale è **1.0**. Ci riserviamo il diritto di non fornire una nuova versione in caso di piccole modifiche, come la correzione di errori di battitura o di formulazioni ai fini di una migliore comprensione, poiché **GitHub** rende chiare tutte le modifiche.
 
+
 ---
-## Details zu SYS412003
+
+## Dettagli su SYS412004
+Solved issue: At some devices the Screen freezes after several hours.    
+**Duration**: Several minutes depending on your internet connection.
+
+[Precedente](#Versioni-del-software)
+
+---
+
+## Dettagli su SYS412003
 Solved issues:
 1. **General:**
     1. Start problems of network, WEB Server and SNTP Client was solved. At some devices NET/WEB services didn’t start. We adapted the start function.
