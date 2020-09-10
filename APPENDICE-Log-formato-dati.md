@@ -1,1 +1,1 @@
-> # Questo capitolo apparirà verso la fine di aprile 2020
+> # Questo capitolo della documentazione è in corso. Tuttavia, la funzione è completamente disponibile.
