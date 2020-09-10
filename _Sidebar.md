@@ -48,7 +48,6 @@
 1. [Schede SD](APPENDICE-Schede-SD)
 1. [Log formato dati](APPENDICE-Log-formato-dati)
 1. [Elementi vocali](APPENDICE-Elementi-vocali) _(in costruzione)_
-1. [Console dei comandi](APPENDICE-Console-dei-comandi) _(in costruzione)_
 1. [USB Serial](APPENDICE-USB-Serial)
 1. [Fusi orari](APPENDICE-Fusi-orari)
 
