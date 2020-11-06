@@ -36,6 +36,7 @@ Esistono 2 possibilità:
 * Preparare la scheda SD 
   * Formattare/suddividere la scheda SD
   * Scaricare l’aggiornamento da Internet, decomprimerlo e copiarlo sulla scheda SD
+* Il dispositivo di misurazione non deve essere collegato ad altri dispositivi tramite USB durante il processo di aggiornamento.
 * Installare
 * Dopo l’aggiornamento, i dati vengono automaticamente eliminati dalla scheda SD. 
 * Il sistema effettua un nuovo avvio per 2 volte
