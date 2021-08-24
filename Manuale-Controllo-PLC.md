@@ -10,7 +10,7 @@ This Chapture describes, how you can connect and configure this feature.
 ### Internal Circuit
 
 _**Korrostop4.0**_ have two potential free connections, that means four pins where you can connect your hardware.
-Every connection allows a maximum of 20 milli Ampere current and 70 Volts (details you will find [here](https://github.com/easymetal/Korrostop4.0-IT/wiki/Tutte le funzioni#Caratteristiche-elettriche)). There are also two pins connected to the internal Power Source. They supply 5.3V with a maximum of 100 mA current. There is no over load protection. Here you see the Schematic of the internal circuit:
+Every connection allows a maximum of 20 milli Ampere current and 70 Volts (details you will find [here](https://github.com/easymetal/Korrostop4.0-IT/wiki/Tutte-le-funzioni#Caratteristiche-elettriche)). There are also two pins connected to the internal Power Source. They supply 5.3V with a maximum of 100 mA current. There is no over load protection. Here you see the Schematic of the internal circuit:
 
 ![ KS40_internal.JPG](https://raw.githubusercontent.com/easymetal/Korrostop4.0-EN/master/Images/KS40_internal.JPG)
 
