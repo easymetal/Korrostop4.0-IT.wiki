@@ -37,7 +37,7 @@
 1. [Rest Server](Manuale-Rest-Server) _(in costruzione)_
 1. [Sistema dei diritti](Manuale-Sistema-dei-diritti) _(in costruzione)_
 1. [Console](Manuale-Console)
-1. [Controllo PLC](Manuale-Controllo-PLC) _(in costruzione)_
+1. [Controllo PLC](Manuale-Controllo-PLC)
 1. [Automazione dei processi](Manuale-Automazione-dei-processi) _(in costruzione)_
 1. [Connessione alla rete](Manuale-Connessione-alla-rete) _(in costruzione)_
 
