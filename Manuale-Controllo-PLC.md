@@ -90,7 +90,7 @@ There are two possibilities to configure then PLC Output:
 
 You can make this decision for every channel in depended.
 
-Binding your external signal to the *Colour Schema* have the benefit, that you have straight forward rules for your colour symbolic. And it is easy to configure. The trash holds for the colour can be configured for the screen and your external signal at [Configuration / Alarm](https://github.com/easymetal/Korrostop4.0-EN/wiki/Manual-Configuration-alarm).
+Binding your external signal to the *Colour Schema* have the benefit, that you have straight forward rules for your colour symbolic. And it is easy to configure. The trash holds for the colour can be configured for the screen and your external signal at [Configuration / Alarm](https://github.com/easymetal/Korrostop4.0-IT/wiki/Manuale-configurazione-allarme).
 
 If you bind your external signals to *Telemetry* you have more control to the behaviour. But it is a little bit more complex to configure it.
 
