@@ -1,7 +1,7 @@
 # PLC Connection
 
 PLC means *P*rogrammable *L*ogic *C*ontroller.
-_**Korrostop4.0**_ supports 2 digital Outputs that can be connected to a PLC or any kind of electronic. With the [screen Config / PLC](https://github.com/easymetal/Korrostop4.0-IT/wiki/Manuale-configurazione-PLC the behaviour of this two channels can be configured. 
+_**Korrostop4.0**_ supports 2 digital Outputs that can be connected to a PLC or any kind of electronic. With the [screen Config / PLC](https://github.com/easymetal/Korrostop4.0-IT/wiki/Manuale-configurazione-PLC) the behaviour of this two channels can be configured. 
 
 This Chapture describes, how you can connect and configure this feature.
 
