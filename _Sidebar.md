@@ -36,8 +36,8 @@
 1. [Web Server](Manuale-Web-Server) _(in costruzione)_
 1. [Rest Server](Manuale-Rest-Server) _(in costruzione)_
 1. [Sistema dei diritti](Manuale-Sistema-dei-diritti) _(in costruzione)_
-1. [Console](Manuale-Console)
-1. [Controllo PLC](Manuale-Controllo-PLC)
+1. [Console](Manuale-Console) EN
+1. [Controllo PLC](Manuale-Controllo-PLC) EN
 1. [Automazione dei processi](Manuale-Automazione-dei-processi) _(in costruzione)_
 1. [Connessione alla rete](Manuale-Connessione-alla-rete) _(in costruzione)_
 
@@ -46,9 +46,9 @@
     1. [Immissioni numeriche](APPENDICE-Immissioni-numeriche)
     1. [Immissioni di testo](APPENDICE-Immissioni-di-testo)
 1. [Schede SD](APPENDICE-Schede-SD)
-1. [Log formato dati](APPENDICE-Log-formato-dati)
+1. [Log formato dati](APPENDICE-Log-formato-dati) EN
 1. [Elementi vocali](APPENDICE-Elementi-vocali) _(in costruzione)_
-1. [USB Serial](APPENDICE-USB-Serial)
+1. [USB Serial](APPENDICE-USB-Serial) EN
 1. [Fusi orari](APPENDICE-Fusi-orari)
 
 #### [Versioni](Versioni)
