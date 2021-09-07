@@ -57,8 +57,6 @@ For more power, you will find this example useful.
 
 You also will find small modules called break out boards, that will do an excellent job for a small price.
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-EN/master/Images/KS40_PLC_MOD.jpg)
-
 ### The easymetal internal training board
 
 This is the schematic for our internal test and training board. There are some diodes and relays for testing and training. It has the look of a tiny traffic light.
@@ -175,9 +173,25 @@ Telemetry Parameters:
 * ` plc1` Current Value of PLC Channel 1
 * ` plc2` Current Value of PLC Channel 2
 
+***Operators:***
 
-Operators:
+Math:
+* `+` Plus: `1 + 2` => `3`
+* `-` Minus: `3 - 1` => `2` 
+* `*` Multiply: `2 * 3` => `6`
+* `/` Divide: `7 / 2` => `3.5`
+* `%` Modulo (Rest of Division): `7 % 3` => `1`
+* `(` Parenthesis `)`: `(1 + 2)` => `3` 
 
+E.g.: `2 + 3 * 4` => `14`; `(2 + 3) * 4` => `20`; 
+
+Boolean:
+
+* `!` Not: `! true` => `false`; `! false` => `true`; `! ! true` => `true`;
+* ` & ` And: `true & true` => `true`; `true & false` => `false`; `false & true` => `false`; `false & false` => `false`; 
+* ` | ` Or: `true | true` => `true`; `true | false` => `true`; `false | true` => `true`; `false> | false` => `false`; 
+
+Comparison:
 
 * `=` Equal
 * `!=` Not Equal
@@ -186,8 +200,10 @@ Operators:
 * `<=` Less than or Equal
 * `>=` Greater than  or Equal
 
+E.g.: `((1 < (5+3)) & (2>1)) | true` => `true`
+
 ### Other Bindings
 
-Generally there can be used every function that evaluate to an Boolean Value. There are a lot of Functions, Constants and Language Constructs like `if then else endif` or user defined `variables`. 
+Generally there can be used every function that evaluate to an Boolean Value. There are a lot of Functions, Constants and Language Constructs like `if then else endif` or user defined `variables`.
 
 For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-EN/wiki/APPENDIX-Language-elements).
