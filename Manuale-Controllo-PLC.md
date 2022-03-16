@@ -100,7 +100,7 @@ But both alternatives are configured with the same [screen](https://github.com/e
 
 **Basic example:**
 
-For PLC1: `get("telemetry","flow_color")!=GREEN`
+For PLC1: `(get("telemetry","flow_color")!=GREEN)&(("telemetry","condin")>5.0)`
 
 For PLC2: `get("telemetry","condout_color")=RED`
 
