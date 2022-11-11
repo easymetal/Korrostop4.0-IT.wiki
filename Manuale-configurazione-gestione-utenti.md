@@ -2,7 +2,7 @@
 
 > Questa schermata viene visualizzata solo agli utenti che hanno effettuato l’accesso con il ruolo Admin.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgUser_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2016%20github.png)
 * 1 - Schermata precedente
 * 2 - Nome utente: deve essere univoco e contenere almeno 4 caratteri
 * 3 - Password: deve essere univoca e contenere almeno 4 caratteri
