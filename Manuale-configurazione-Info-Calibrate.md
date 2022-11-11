@@ -1,6 +1,6 @@
 Questa schermata è stata sviluppata per consentire al personale tecnico di supporto di verificare il sistema.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgCalibrate_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2023%20-%20github.png)
 
 * 1 - Schermata precedente
 * 2 - Dati di misurazione per il sensore di conduttanza 1
