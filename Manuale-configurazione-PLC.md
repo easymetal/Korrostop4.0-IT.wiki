@@ -1,6 +1,6 @@
 Qui viene _programmato_ quando attivare le uscite ACMP (PLC).
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgPLC_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2017%20-%20github.png)
 
 * 1 - Schermata precedente
 * 2 - Funzione canale 1: prima riga
