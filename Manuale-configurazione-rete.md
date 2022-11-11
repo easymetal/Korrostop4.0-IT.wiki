@@ -33,7 +33,7 @@ La connessione alla rete offre i seguenti vantaggi:
 
 ### Tramite `* 5 - Dettagli sulla configurazione Wi-Fi` si passa alla seguente schermata:
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgNetworkWIFI_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/network%20wifi%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - Nome host (accessibilità di questo dispositivo tramite interfaccia di rete LAN)
 * 3 - SSID (nome) della propria WLAN
