@@ -71,13 +71,13 @@ Dopo `4 - Avviare il download` viene visualizzato il seguente messaggio: Attende
 Ora il sistema è pronto per l’installazione:
 
 ![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgUpdate2_small.jpg)
-* 1 - L’aggiornamento sulla scheda SD è SYS202002
-* 2 - L’aggiornamento su Internet è SYS202002
+* 1 - L’aggiornamento sulla scheda SD è SYS202005
+* 2 - L’aggiornamento su Internet è SYS202005
 * 3 - Iniziare l’installazione
 
 Dopo `3 - Iniziare l’installazione` viene visualizzata la seguente immagine (simile alla schermata di boot, ma con altre informazioni):
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgUpdate3_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page0.PNG)
 
 Alla fine segue la normale schermata di boot. 
 ### L’installazione è ora terminata!
