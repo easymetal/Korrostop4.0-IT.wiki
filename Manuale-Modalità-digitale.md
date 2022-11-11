@@ -1,4 +1,4 @@
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgDigital_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%202%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - **Nome dispositivo** (all’inizio si basa sul numero di serie; può essere modificato in ogni momento)
 * 3 - Schermata successiva
