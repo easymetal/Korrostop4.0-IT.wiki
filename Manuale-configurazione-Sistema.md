@@ -1,6 +1,6 @@
 Impostazione delle proprietà del sistema.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgSystem_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2015%20-%20github.png)
 
 * 1 - Schermata precedente
 * 2 - Nome del dispositivo: vedere i dettagli a riguardo qui di seguito
