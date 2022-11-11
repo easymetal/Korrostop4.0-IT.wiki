@@ -7,7 +7,7 @@ La connessione alla rete offre i seguenti vantaggi:
 
 > Attenzione: le configurazioni di rete devono essere eseguite sempre e soltanto dopo aver consultato il reparto IT della propria azienda o l’amministratore della rete.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgNetwork_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2012%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - Attivazione e disattivazione della rete cablata (LAN)
 * 3 - Dettagli sulla configurazione LAN
