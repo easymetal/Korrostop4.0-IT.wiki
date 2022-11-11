@@ -2,7 +2,7 @@ Non appena _**Korrostop4.0**_ è stato collegato alla corrente elettrica, viene 
 
 I numeri di versione visualizzati sono rilevanti soltanto nel caso in cui risulti necessario rivolgersi al servizio di assistenza (possono essere letti successivamente anche dalla schermata Info). Lo schermo passa automaticamente alla visualizzazione dei dati. _Non è richiesta alcuna azione da parte dell’utente._
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/PgBoot_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%200%20-%20github.png)
 * 1 - Versione schermo
 * 2 - Versione programma
 * 3 - Informazioni sul boot
