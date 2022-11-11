@@ -1,6 +1,6 @@
 Impostazioni per la visualizzazione e il comportamento d’uso.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgGUI_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2011%20-%20github.png)
 
 * 1 - Schermata precedente: indietro e salva
 * 2 - Schermata di avvio: schermata dopo la procedura di boot
