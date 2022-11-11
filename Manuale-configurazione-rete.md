@@ -59,7 +59,7 @@ La connessione alla rete offre i seguenti vantaggi:
 
 ### Tramite `* 7 - Dettagli sulla configurazione ACCESS POINT` si passa alla seguente schermata:
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgNetworkAP_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/network%20AP%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - Nome host (accessibilità di questo dispositivo tramite il proprio ACCESS POINT)
 * 3 - SSID (nome) della propria WLAN
