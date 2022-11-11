@@ -4,7 +4,7 @@ _**Korrostop4.0**_ visualizza i valori di misurazione in colori diversi. Qui è 
 
 > Se un valore di misurazione non deve passare attraverso tutte le 5 fasi di colore, è possibile usare valori soglia irraggiungibili (ad es. valori di conduttanza negativi). I valori devono sempre essere maggiori o uguali al valore precedente, da sinistra a destra.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgAlarm_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2022%20-%20github.png)
 
 * 1 - Schermata precedente
 * 2 - Rosso fino a: Vedere l’indicazione precedente
