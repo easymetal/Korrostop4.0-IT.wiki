@@ -2,7 +2,7 @@ Possibilità di selezionare la lingua desiderata.
 
 > Attenzione: le schermate destinate prevalentemente al personale tecnico al momento sono disponibili solo in lingua inglese.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgSprachen_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%209%20-%20github.png)
 
 * 1 - Schermata precedente - Controllo e domanda se salvare o rimuovere
 * 2 - Lingue selezionabili
