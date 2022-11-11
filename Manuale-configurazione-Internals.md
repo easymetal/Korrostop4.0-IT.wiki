@@ -1,6 +1,6 @@
 Varie informazioni sul sistema interno. Questa schermata serve al personale tecnico di supporto per verificare il sistema e ricercare errori.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgInternals_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2021%20-github.jpg)
 * 1 - Schermata precedente
 * 2 - Passaggio tra le diverse informazioni
 * 3 - Elenco numerico delle informazioni
