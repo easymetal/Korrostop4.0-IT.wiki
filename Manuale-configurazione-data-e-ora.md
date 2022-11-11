@@ -2,7 +2,7 @@
 
 > All’avvio e nella configurazione viene usata la stessa schermata. Non è possibile modificare l’ora e la data nella configurazione.
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%201%20-%20github.png)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2013%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - È possibile definire il fuso orario. Vedere anche [Fusi orari](APPENDICE-Fusi-orari)
 * 3 - Selezione rapida fuso orario - vedere di seguito
