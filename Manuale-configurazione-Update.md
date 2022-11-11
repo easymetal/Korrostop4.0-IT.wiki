@@ -56,7 +56,7 @@ Esistono 2 possibilità:
 
 Dopo la selezione di `5 - Avviare la ricerca di aggiornamenti sulla scheda SD e Internet.` viene visualizzato quanto segue:
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
+![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgUpdate1_small.jpg)
 * 1 - Schermata precedente
 * 2 - Nessun aggiornamento sulla scheda SD
 * 3 - Versione SYS202002 pronta da scaricare da Internet
