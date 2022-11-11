@@ -45,7 +45,7 @@ Esistono 2 possibilità:
 
 ## Situazione di partenza
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgUpdate0_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
 * 1 - Schermata precedente
 * 2 - Impostazione per il server di aggiornamento specifici dell’azienda e il percorso d’accesso WEB (solo dopo autorizzazione e messa a disposizione da parte del reparto IT della propria azienda)
 * 3 - Salvare le impostazioni indicate sopra
