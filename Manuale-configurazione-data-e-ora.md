@@ -20,7 +20,7 @@
 
 Tramite `3 -  Selezione rapida fuso orario` si passa alla selezione dei fusi orari più importanti:
 
-![Immagine](https://github.com/easymetal/Korrostop4.0-IT/blob/master/Images/pgTimezoneSelect_small.jpg)
+![Immagine](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2013%20-%20github.png)
 * 1 - Passa alla schermata precedente senza rilevare i dati
 * 2 - Numero progressivo
 * 3 - Fuso orario (come indicazione o elenco di città)
