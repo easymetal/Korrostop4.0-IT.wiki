@@ -15,7 +15,8 @@ _**Korrostop4.0**_ visualizza i valori di misurazione in colori diversi. Qui è 
 * 7 - Tutti i valori soglia per il valore di conduttanza in uscita
 * 8 - Tutti i valori soglia per la qualità d’acqua di **E.KO IONISER**
 * 9 - Tutti i valori soglia per la temperatura dell’acqua
-* 10 - Tutti i valori soglia per la temperatura chip - temperatura dell’elettronica - (attualmente non in uso)
-* 11 - Definisce se visualizzare singoli elementi in colore lampeggiante sullo schermo in caso di dati di misurazione non validi.
+* 10 - Tutti i valori soglia per il flusso
+* 11 - Tutti i valori soglia per la temperatura chip - temperatura dell’elettronica - (attualmente non in uso)
+* 12 - Definisce se visualizzare singoli elementi in colore lampeggiante sullo schermo in caso di dati di misurazione non validi.
 
 > Per impostazione di fabbrica, questi valori sono ottimizzati per le macchine EDM. In caso di utilizzo in altri settori, i valori possono essere modificati in qualsiasi momento.
