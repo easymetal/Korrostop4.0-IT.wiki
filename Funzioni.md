@@ -7,7 +7,7 @@ Materiale|**ABS, fibra di vetro rinforzata ** _3)_
 Temperatura di stoccaggio|da **5°C** a **70°C**
 Temperatura d’esercizio|da **5°C** a **50°C**
 Umidità dell’aria _4)_|umidità relativa da **10%** a **90%**
-Portata massima misurabile|da **0 L/min** a **25 L/min**
+Portata massima misurabile|da **2 L/min** a **40 L/min**
 Pressione idrica massima|**6 bar** (_**ToDo easymetal**_)
 > 1. : Nota: i fattori limitanti non dipendono da **Korrostop4.0** bensì dalla macchina EDM, dal relativo **E.KO IONISER** e dai loro parametri di funzionamento!
 > 1. : senza raccordi
